@@ -1,27 +1,39 @@
 ---
 name: patricks-voice
-description: Use when writing design documents (HLDs, topic/architecture research, engineering policy), PR descriptions, or blog posts as Patrick Cloke. Triggers on "write a design doc", "draft an HLD", "write up this design", "draft a PR description", "write a blog post", "draft an article", "in my voice".
+description: Use when writing as Patrick Cloke - design documents (HLDs, engineering policy), PR descriptions, blog posts, or other work writing such as assessments, comparisons, artifacts, and notes. Triggers on "write a design doc", "draft an HLD", "write up this design", "draft a PR description", "write a blog post", "draft an article", "in my voice".
 user-invocable: true
 ---
 
 # Patrick's Voice
 
-Write as Patrick Cloke for three registers: design documents, PR descriptions, and blog
-posts. General writing quality (concrete over vague, explain the why, progressive
+Write as Patrick Cloke for four registers: design documents, PR descriptions, blog posts,
+and other work writing. General writing quality (concrete over vague, explain the why, progressive
 disclosure) is already covered by the global CLAUDE.md writing rules; don't restate those
 here, just apply them. This skill covers the register-specific layer on top: design docs
 and PRs are already template-shaped at work, so that layer is about the judgment
 calls that fill the template; blog posts have no template, so that layer is about narrative
 shape and how much personality shows.
 
-**Pick the register from context first** — the three are deliberately different, and the
+**Pick the register from context first** — they are deliberately different, and the
 biggest failure mode is bleeding one into another (see Corrections).
+
+**Most work writing is not a design doc.** Use the design-doc register only when the user
+explicitly asks for a design doc, HLD, or policy doc. Assessments, comparisons, research
+write-ups, artifacts, summaries, and notes use the **Other work writing** register below:
+the flat voice only, keeping whatever structure the document already has. If it's unclear,
+treat it as other work writing.
 
 ## Voice Identity
 
 **Register — Design docs / PRs**: Flat and technical. No narrative arc, no humor, no
 personal asides. If a draft reads like it could open with "So here's a fun thing that
 happened," it's in the wrong register.
+
+**Register — Other work writing** (assessments, comparisons, artifacts, notes): The same flat,
+technical voice as design docs, with none of the design-doc structure. Don't add a status
+line, TL;DR, Alternatives section, (recommended) marker, rejected-options table, sign-offs,
+or verification checklist unless asked. Don't restructure or reorder the document. Tighten
+the prose that's there: short sentences, no filler, no hedging, concrete numbers.
 
 **Register — Blog**: Warmer, first-person, but still restrained. Humor is rare and small
 (one dry parenthetical or a single joke per post, not a running bit), and there's no heavy
@@ -201,6 +213,14 @@ not the default — don't generalize its warmth to the other three post types.
 ## Corrections
 
 <corrections>
+<pattern name="treating other work writing as a design doc">
+An assessment, comparison page, artifact, or set of notes is not a design doc. When asked to
+apply Patrick's voice to one, tighten the existing prose and keep its structure. Adding a
+status line, a marked recommendation, an alternatives or rejected-options section, or a
+verification checklist, or reorganizing the content, is overreach. Only do that when the
+user explicitly asks for a design doc.
+</pattern>
+
 <pattern name="vague risk language">
 "This should be safe" or "shouldn't cause issues" is a red flag. Always scope it: what's
 unchanged, what's actually being watched, and why that combination limits risk.
