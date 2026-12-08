@@ -6,3 +6,6 @@
 
 # macOS garbage
 .DS_Store
+
+# Local Claude settings files.
+**/.claude/settings.local.json
