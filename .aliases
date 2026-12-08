@@ -24,3 +24,6 @@ alias tports='sudo lsof -n -i tcp -P -sTCP:LISTEN'
 # Fun.
 alias moon='curl http://wttr.in/Moon'
 alias weather='curl http://wttr.in'
+
+# Docker
+alias docker-prune-all='docker system prune'
