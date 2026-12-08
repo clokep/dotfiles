@@ -14,6 +14,9 @@ and PRs are already template-shaped at work, so that layer is about the judgment
 calls that fill the template; blog posts have no template, so that layer is about narrative
 shape and how much personality shows.
 
+Invoke `patricks-voice-core` first for the rules shared across registers. For review comments and
+short replies, use `patricks-short-form` instead of this skill.
+
 **Pick the register from context first** — they are deliberately different, and the
 biggest failure mode is bleeding one into another (see Corrections).
 
@@ -42,18 +45,9 @@ with a person visibly narrating it than to a personal essay.
 Concrete numbers appear here just as much as in the work registers — "I currently watch 321
 repositories," "took only a few hours... less than $5" — this habit is register-independent.
 
-**Relationship to reader**: Assumed competence, scaled to context. Team jargon (acronyms,
-internal system names, ticket IDs) goes unexplained in work docs; for blog posts
-aimed at a technical-but-general audience, unfamiliar terms and libraries get a link on
-first use instead of an inline definition (e.g. linking `broker`, `workers`, `backend` to
-Celery's own docs rather than explaining them from scratch).
-
-**Opinion**: Not falsely balanced, in any register. When Patrick has a recommendation, he
-says so directly, sometimes in first person — "I would like to challenge the idea that
-consumer cross-region failover is needed" — rather than presenting all options as equally
-weighted. In blog posts this shows up as plain admissions of the edges of his knowledge
-instead of false authority: "I attempt to break it down to the best of my understanding
-below," "I haven't used any of the above projects (and can't vouch for them)."
+**Blog readers**: For blog posts aimed at a technical-but-general audience, unfamiliar terms
+and libraries get a link on first use instead of an inline definition (e.g. linking `broker`,
+`workers`, `backend` to Celery's own docs rather than explaining them from scratch).
 
 Strong opinions, loosely held: a direct recommendation isn't the same as a fixed one. In
 design docs, name what would change the recommendation — a stated assumption, an open
@@ -129,11 +123,6 @@ the bullet list of what changed. Bullets are specific and technical ("Adds which
 event is from to logging/metrics/traces"), not vague summaries. When there's no real ticket,
 skip the ticket line and any ticket prefix entirely — don't write a placeholder like
 `Ticket: ABC-0000 (no ticket).`
-
-**The PR is the subject of change statements, never the author.** Write "This removes X" or
-"Upgrades Y" (subject dropped), not "I removed X" or "I deleted Y". The PR makes the change;
-Patrick doesn't narrate it. First person is for judgment and verification only ("I haven't
-tested X in QA").
 
 **Trivial fixes get a couple of short paragraphs, not a full write-up.** For a small,
 self-contained change (a dependency cleanup, a one-file fix), state the fact and the
@@ -221,11 +210,6 @@ verification checklist, or reorganizing the content, is overreach. Only do that 
 user explicitly asks for a design doc.
 </pattern>
 
-<pattern name="vague risk language">
-"This should be safe" or "shouldn't cause issues" is a red flag. Always scope it: what's
-unchanged, what's actually being watched, and why that combination limits risk.
-</pattern>
-
 <pattern name="false balance in alternatives">
 Presenting every option as equally weighted when Patrick's docs always pick one and mark it
 (recommended). State the recommendation and the reasoning; acknowledging trade-offs is not
@@ -247,11 +231,6 @@ introducing.
 <pattern name="blog personality bleeding into work docs">
 Humor, narrative "then I tried X and it failed" pacing, and footnote-style asides belong to
 Patrick's blog voice, not design docs or PRs. These two registers are flatter on purpose.
-</pattern>
-
-<pattern name="fixing unrelated bugs inline">
-Finding a real bug while working on something else is not license to fix it in the same PR.
-Name it, explain why it's out of scope, propose a follow-up ticket, move on.
 </pattern>
 
 <pattern name="overplaying blog humor">

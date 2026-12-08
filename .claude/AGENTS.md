@@ -11,6 +11,10 @@
 - Use the AskUserQuestion tool whenever you have questions for me, instead of presenting me with
   text options. Make sure to explain the question adequately and give me the reason for the
   recommendation.
+- Exception: when a draft needs my review (ticket, PR body, doc section, commit message), show the
+  full draft and end the turn. Don't call AskUserQuestion in the same turn, because the dialog
+  hides the text above it. Use AskUserQuestion only for decisions that make sense on their own,
+  with the needed context in the question itself.
 - Flag things that are worth flagging up front, don't just say/insinuate things are "worth flagging"
 - Repositories are usually checked out under ~/code; prefer using local code instead of GitHub.
 - Always get user approval before you save a memory
@@ -92,6 +96,7 @@ These are steps to follow whenever we're building new features, fixing bugs, etc
   didn't introduce, surface it and propose a follow-up ticket — don't fix it inline just because
   it's small or nearby.
 * Write/update documentation with the change, don't batch it for later.
+* Metrics and observability are part of each feature ticket's AC, never a separate ticket.
 * Use TDD whenever it makes sense to.
 * Strong, strict typing & "making illegal states unrepresentable" should be an ethos.
 
